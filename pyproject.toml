@@ -3,7 +3,7 @@ requires = ["maturin>=1.16,<2.0"]
 build-backend = "maturin"
 
 [project]
-name = "ruo-window"
+name = "vitre"
 version = "0.1.0"
 description = "Ruo windowing and input: windows, events and platform integration"
 requires-python = ">=3.12"
@@ -17,4 +17,4 @@ classifiers = [
 [tool.maturin]
 features = ["pyo3/extension-module"]
 python-source = "python"
-module-name = "ruo_window._native"
+module-name = "vitre._native"

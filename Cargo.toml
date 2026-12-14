@@ -1,11 +1,11 @@
 [package]
-name = "ruo-window"
+name = "vitre"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
 
 [lib]
-name = "ruo_window"
+name = "vitre"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
