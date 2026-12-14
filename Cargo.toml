@@ -1,11 +1,11 @@
 [package]
-name = "vitre"
+name = "ewis"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
 
 [lib]
-name = "vitre"
+name = "ewis"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
